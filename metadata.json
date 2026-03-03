@@ -1,0 +1,5 @@
+{
+  "name": "Livraria Acadêmica",
+  "description": "Plataforma para venda de livros, TCCs e monografias, com ferramentas de edição de imagens assistidas por IA.",
+  "requestFramePermissions": []
+}

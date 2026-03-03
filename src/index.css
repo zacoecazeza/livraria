@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Libre Baskerville", serif;
+}
+
+body {
+  @apply bg-[#FDFCF8] text-[#1A1A1A] font-sans;
+}
+
+.academic-card {
+  @apply bg-white border border-[#E5E1D8] rounded-2xl overflow-hidden transition-all duration-300 hover:shadow-xl hover:border-[#D1C9B8];
+}
+
+.btn-primary {
+  @apply bg-[#3D3D29] text-white px-6 py-3 rounded-full font-medium transition-all hover:bg-[#2A2A1C] active:scale-95 disabled:opacity-50;
+}
+
+.btn-secondary {
+  @apply border border-[#3D3D29] text-[#3D3D29] px-6 py-3 rounded-full font-medium transition-all hover:bg-[#F5F2ED] active:scale-95;
+}
+
+.glass-panel {
+  @apply bg-white/80 backdrop-blur-md border border-white/20 shadow-lg;
+}
+
